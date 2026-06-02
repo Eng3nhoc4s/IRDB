@@ -1,0 +1,50 @@
+Filetype: IR signals file
+Version: 1
+# 
+name: Run
+type: parsed
+protocol: NECext
+address: 1D 06 00 00
+command: 00 FF 00 00
+# 
+name: Stop
+type: parsed
+protocol: NECext
+address: 1D 06 00 00
+command: 02 FD 00 00
+# 
+name: Repeat
+type: parsed
+protocol: NECext
+address: 1D 06 00 00
+command: 05 FA 00 00
+# 
+name: Prev
+type: parsed
+protocol: NECext
+address: 1D 06 00 00
+command: 08 F7 00 00
+# 
+name: Pause
+type: parsed
+protocol: NECext
+address: 1D 06 00 00
+command: 09 F6 00 00
+# 
+name: Next
+type: parsed
+protocol: NECext
+address: 1D 06 00 00
+command: 0A F5 00 00
+# 
+name: Less_brightness
+type: parsed
+protocol: NECext
+address: 1D 06 00 00
+command: 10 EF 00 00
+# 
+name: More_brightness
+type: parsed
+protocol: NECext
+address: 1D 06 00 00
+command: 12 ED 00 00
